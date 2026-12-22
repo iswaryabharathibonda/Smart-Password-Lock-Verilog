@@ -7,7 +7,11 @@ Results and Analysis
 
 The Smart Password Lock design was verified using Verilog HDL testbench simulation. The waveform demonstrates password verification, password change, unlock operation, error detection, and attempt counting.
 
-"Simulation Waveform" (simulation.png)
+### 1. Simulation Results
+
+The design was verified using Verilog HDL testbench simulation.
+
+![Simulation Waveform](simulation.png.jpeg)
 
 2. FPGA Resource Utilization
 
@@ -19,7 +23,11 @@ Flip-Flops| 22| 82000
 I/O| 47| 300
 BUFG| 1| 32
 
-"FPGA Utilization" (utilization.png)
+### 2. FPGA Resource Utilization
+
+The design was synthesized using Xilinx Vivado.
+
+![FPGA Utilization](utilization.png.jpeg)
 
 3. Timing Analysis
 
@@ -29,8 +37,14 @@ BUFG| 1| 32
 - Hold Failing Endpoints: 0
 
 All user-specified timing constraints are met.
+### 3. Timing Analysis
 
-"Timing Analysis" (timing.png)
+- WNS: 7.778 ns
+- WHS: 0.216 ns
+- Setup Failing Endpoints: 0
+- Hold Failing Endpoints: 0
+
+![Timing Analysis](timing.png.jpeg)
 
 4. Power Analysis
 
@@ -39,4 +53,10 @@ All user-specified timing constraints are met.
 - Device Static Power: 0.081 W
 - Junction Temperature: 25.2°C
 
-"Power Analysis" (power.png)
+### 4. Power Analysis
+
+- Total On-Chip Power: 0.083 W
+- Dynamic Power: 0.002 W
+- Device Static Power: 0.081 W
+
+![Power Analysis](power.png.jpeg)
