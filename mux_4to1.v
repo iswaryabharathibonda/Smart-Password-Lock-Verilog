@@ -1,0 +1,40 @@
+`timescale 1ns / 1ps
+//////////////////////////////////////////////////////////////////////////////////
+// Company: 
+// Engineer: 
+// 
+// Create Date: 26.11.2026 18:35:18
+// Design Name: 
+// Module Name: mux_4to1
+// Project Name: 
+// Target Devices: 
+// Tool Versions: 
+// Description: 
+// 
+// Dependencies: 
+// 
+// Revision:
+// Revision 0.01 - File Created
+// Additional Comments:
+// 
+//////////////////////////////////////////////////////////////////////////////////
+
+
+`timescale 1ns/1ps
+module mux_4to1(
+    input [3:0] data_in,
+    input [1:0] select,
+    output reg data_out
+);
+
+always @(*) begin
+    case(select)
+        2'b00: data_out = data_in[0];
+        2'b01: data_out = data_in[1];
+        2'b10: data_out = data_in[2];
+        2'b11: data_out = data_in[3];
+        default: data_out = 1'b0;
+    endcase
+end
+
+endmodule
